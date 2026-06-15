@@ -49,10 +49,22 @@ This project was developed as part of the **Community Engagement Project** durin
 ### Steps to Run the Project
 
 1. Install and start **XAMPP**.
+
 2. Start the **Apache** and **MySQL** services.
+
 3. Clone this repository or download it as a ZIP file.
+
 4. Copy the project folder into the `htdocs` directory of XAMPP.
-5. Open your browser and navigate to:
+
+5. Open **phpMyAdmin** and create a database named:
+
+   ```
+   grampanchayat
+   ```
+
+6. Import the provided `grampanchayat.sql` file into the database.
+
+7. Open your browser and navigate to:
 
    ```
    http://localhost/grampanchayat
@@ -62,9 +74,31 @@ This project was developed as part of the **Community Engagement Project** durin
 
 ## Database Information
 
-> **Note:** The SQL database export file is not included in this repository.
+A sample database export file, **`grampanchayat.sql`**, is included in this repository.
 
-To run the project successfully, the database structure must be recreated manually or obtained separately if available.
+The SQL file contains:
+
+* Database structure required by the application
+* Sample user accounts
+* Sample tax records for testing purposes
+
+Import this file into phpMyAdmin before running the project.
+
+---
+
+## Sample Login Credentials
+
+### Admin Account
+
+* Email: `admin@example.com`
+* Password: `admin123`
+
+### User Account
+
+* Email: `user1@example.com`
+* Password: `user123`
+
+> These accounts are provided solely for demonstration and testing purposes.
 
 ---
 
@@ -83,7 +117,7 @@ The project reflects its current academic implementation and has some limitation
 * Users cannot change their passwords.
 * Payment history tracking is not implemented.
 * Administrators cannot view a consolidated payment history.
-* Database export (`.sql`) file is not included in the repository.
+* The application is intended for demonstration and learning purposes and is not production-ready.
 
 ---
 
@@ -97,7 +131,8 @@ Potential enhancements for future development include:
 * Integration with real payment gateways
 * Improved user interface and user experience
 * Enhanced security measures
-* Complete database documentation and setup scripts
+* Better validation and error handling
+* Expanded administrative features
 
 ---
 
